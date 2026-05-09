@@ -2,6 +2,14 @@ import React from "react";
 import ItemLayout from "./ItemLayout";
 import Link from "next/link";
 
+const StatCard = ({ label, value, subtext }) => (
+  <div className="flex flex-col items-center justify-center p-4 bg-accent/5 rounded-lg">
+    <div className="text-3xl md:text-4xl font-bold text-accent">{value}</div>
+    <div className="text-sm md:text-base text-foreground mt-1">{label}</div>
+    {subtext && <div className="text-xs text-muted mt-1">{subtext}</div>}
+  </div>
+);
+
 const AboutDetails = () => {
   return (
     <section className="py-20 w-full">
@@ -31,61 +39,46 @@ My journey at the intersection of web development, AI, and ML is powered by a fu
           className={"col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >
           <p className="font-semibold w-full text-left text-2xl sm:text-5xl">
-            1+{" "}
+            2+{" "}
             <sub className="font-semibold text-base">years of experience</sub>
           </p>
         </ItemLayout>
 
         <ItemLayout
-          className={"col-span-full sm:col-span-6 md:col-span-4 !p-0"}
+          className={"col-span-full sm:col-span-6 md:col-span-4"}
         >
+          <StatCard label="Repositories" value="168" />
+        </ItemLayout>
+
+        <ItemLayout className={"col-span-full md:col-span-8"}>
+          <StatCard label="Followers" value="49" subtext="on GitHub" />
+        </ItemLayout>
+
+        <ItemLayout className={"col-span-full !p-0"}>
           <img
             className="w-full h-auto"
-            src={`${process.env.NEXT_PUBLIC_GITHUB_STATS_URL}/api/top-langs?username=codebucks27&theme=transparent&hide_border=true&title_color=FEFE5B&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false`}
-            alt="Muneer Ali"
+            src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,python,tensorflow,pytorch,tailwind,firebase,mongodb,aws,docker,git,github,html,css,nodejs,vercel,figma,linux"
+            alt="Tech Stack"
             loading="lazy"
           />
         </ItemLayout>
 
-        <ItemLayout className={"col-span-full md:col-span-8 !p-0"}>
-          <img
-            className="w-full h-auto"
-            src={`${process.env.NEXT_PUBLIC_GITHUB_STATS_URL}/api?username=codebucks27&theme=transparent&hide_border=true&title_color=FEFE5B&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false`}
-            alt="Muneer Ali"
-            loading="lazy"
-          />
+        <ItemLayout className={"col-span-full md:col-span-4"}>
+          <StatCard label="Following" value="39" />
         </ItemLayout>
 
-        <ItemLayout className={"col-span-full"}>
-          <img
-            className="w-full h-auto"
-            src={`https://skillicons.dev/icons?i=appwrite,aws,babel,bootstrap,cloudflare,css,d3,docker,figma,firebase,gatsby,git,github,graphql,html,ipfs,js,jquery,kubernetes,linux,mongodb,mysql,netlify,nextjs,nodejs,npm,postgres,react,redux,replit,sass,supabase,tailwind,threejs,vercel,vite,vscode,yarn`}
-            alt="Muneer Ali"
-            loading="lazy"
-          />
+        <ItemLayout className={"col-span-full md:col-span-4"}>
+          <StatCard label="Projects" value="40+" />
         </ItemLayout>
 
-        <ItemLayout className={"col-span-full md:col-span-6 !p-0"}>
-          <img
-            className="w-full h-auto"
-            src={`${process.env.NEXT_PUBLIC_GITHUB_STREAK_STATS_URL}?user=codebucks27&theme=dark&hide_border=true&type=svg&background=EB545400&ring=FEFE5B&currStreakLabel=FEFE5B`}
-            alt="Muneer Ali"
-            loading="lazy"
-          />
-        </ItemLayout>
-
-        <ItemLayout className={"col-span-full md:col-span-6 !p-0"}>
+        <ItemLayout className={"col-span-full md:col-span-4"}>
           <Link
-            href="https://github.com/codebucks27/Nextjs-contentlayer-blog"
+            href="https://github.com/Muneerali199?tab=repositories"
             target="_blank"
-            className="w-full"
+            className="flex flex-col items-center justify-center p-4 bg-accent/5 rounded-lg hover:bg-accent/10 transition-colors"
           >
-            <img
-              className="w-full h-auto"
-              src={`${process.env.NEXT_PUBLIC_GITHUB_STATS_URL}/api/pin/?username=codebucks27&repo=Nextjs-contentlayer-blog&theme=transparent&hide_border=true&title_color=FEFE5B&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false&description_lines_count=2`}
-              alt="Muneer Ali"
-              loading="lazy"
-            />
+            <div className="text-3xl md:text-4xl font-bold text-accent">55+</div>
+            <div className="text-sm md:text-base text-foreground mt-1">Public Repos</div>
           </Link>
         </ItemLayout>
       </div>

@@ -11,13 +11,14 @@ const inter = Inter({
 
 export const metadata = {
   title: {
-    template:
-      "Next.js Portfolio Created with Three.js and Tailwind CSS | %s | Muneer Ali",
-    default:
-      "Next.js Portfolio Created with Three.js and Tailwind CSS by Muneer Ali",
+    template: "Muneer Ali | %s",
+    default: "Muneer Ali | 3D Wizard Portfolio",
   },
   description:
-    "A unique creative portfolio designed by Muneer Ali with cutting-edge technologies like Next.js, Tailwind CSS, Three.js, and Framer Motion. Experience the art of modern web development firsthand. Checkout CodeBucks on youtube.",
+    "A unique creative portfolio designed by Muneer Ali with cutting-edge technologies like Next.js, Tailwind CSS, Three.js, and Framer Motion. Experience the art of modern web development firsthand.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({ children }) {
