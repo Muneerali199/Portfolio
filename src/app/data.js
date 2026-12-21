@@ -98,6 +98,12 @@ export const BtnList = [
         newTab: true,
     },
     {
+        label: "Instagram",
+        link: "https://www.instagram.com/muneer.exec/",
+        icon: "instagram",
+        newTab: true,
+    },
+    {
         label: "Resume",
         link: "/Resume.pdf",
         icon: "resume",

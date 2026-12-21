@@ -6,9 +6,9 @@ import { createPortal } from "react-dom";
 
 const Modal = ({ onClose, toggle }) => {
   return createPortal(
-    <div className="fixed inset-0 bg-background/60 backdrop-blur-sm flex items-center justify-center">
+    <div className="fixed inset-0 bg-background/80 flex items-center justify-center">
       <div
-        className="bg-background/20 border border-accent/30 border-solid backdrop-blur-[6px]
+        className="bg-background/40 border border-accent/30 border-solid
             py-8 px-6 xs:px-10 sm:px-16 rounded shadow-glass-inset text-center space-y-8
             "
       >
@@ -42,7 +42,7 @@ const Sound = () => {
   const handleFirstUserInteraction = () => {
     const musicConsent = localStorage.getItem("musicConsent");
     if (musicConsent === "true" && !isPlaying) {
-      audioRef.current.play();
+      audioRef.current.play().catch(() => {});
       setIsPlaying(true);
     }
 
@@ -75,7 +75,7 @@ const Sound = () => {
   const toggle = () => {
     const newState = !isPlaying;
     setIsPlaying(!isPlaying);
-    newState ? audioRef.current.play() : audioRef.current.pause();
+    newState ? audioRef.current.play().catch(() => {}) : audioRef.current.pause();
     localStorage.setItem("musicConsent", String(newState));
     localStorage.setItem("consentTime", new Date().toISOString());
     setShowModal(false);
@@ -86,7 +86,7 @@ const Sound = () => {
         <Modal onClose={() => setShowModal(false)} toggle={toggle} />
       )}
 
-      <audio ref={audioRef} loop>
+      <audio ref={audioRef} loop preload="none">
         <source src={"/audio/birds39-forest-20772.mp3"} type="audio/mpeg" />
         your browser does not support the audio element.
       </audio>

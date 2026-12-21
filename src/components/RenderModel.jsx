@@ -9,11 +9,16 @@ const RenderModel = ({ children, className }) => {
     <Canvas
       className={clsx("w-screen h-screen -z-10 relative", className)}
       shadows={false}
-      dpr={[1, 2]}
-      // dpr is the device pixel ratio. Here we are setting it to 1 and 2 for retina displays to prevent blurriness in the model rendering on high resolution screens.
+      // Lower max DPR than 2 to cut GPU fill cost on retina screens.
+      dpr={[1, 1.5]}
+      // Let R3F lower resolution automatically if frames get slow.
+      performance={{ min: 0.5 }}
+      gl={{ antialias: true, powerPreference: "high-performance" }}
     >
       <Suspense fallback={null}>{children}</Suspense>
-      <Environment preset="dawn" />
+      {/* Same HDRI as the original preset="dawn", now served from /public
+          so it loads fast and needs no remote CDN. */}
+      <Environment files="/hdr/kiara_1_dawn_1k.hdr" />
     </Canvas>
   );
 };

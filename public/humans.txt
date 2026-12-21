@@ -1,0 +1,14 @@
+/* TEAM */
+  Name: Muneer Ali
+  Role: AI & Full-Stack Developer, Content Creator
+  Location: Delhi, India
+  Website: https://muneerali.com
+  GitHub: https://github.com/Muneerali199
+  Instagram: https://www.instagram.com/muneer.exec/
+  LinkedIn: https://www.linkedin.com/in/muneer-ali
+
+/* SITE */
+  Last update: 2026/12/21
+  Language: English
+  Stack: Next.js, React, Three.js, Tailwind CSS, Framer Motion
+  Hosting: Vercel

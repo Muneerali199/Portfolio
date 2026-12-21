@@ -7,8 +7,7 @@ const container = {
   show: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.3,
-      delayChildren: 1.5,
+      staggerChildren: 0.04,
     },
   },
 };

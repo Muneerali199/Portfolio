@@ -9,7 +9,7 @@ const HomeBtn = () => {
     <NavLink
       initial={{ scale: 0 }}
       animate={{ scale: 1 }}
-      transition={{ delay: 1 }}
+      transition={{ delay: 0.1 }}
       href={"/"}
       target={"_self"}
       className="text-foreground  rounded-full flex items-center justify-center
@@ -17,7 +17,7 @@ const HomeBtn = () => {
         "
       aria-label={"home"}
       name={"home"}
-      prefetch={false}
+      prefetch={true}
     >
       <span className="relative  w-14 h-14 p-4  hover:text-accent">
         <Home className="w-full h-auto" strokeWidth={1.5} />

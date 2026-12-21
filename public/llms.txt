@@ -1,0 +1,55 @@
+# Muneer Ali
+
+> Muneer Ali (GitHub: Muneerali199, Instagram: @muneer.exec) is an AI and full-stack developer and content creator from Delhi, India. He builds AI-first web products and has 17.5K+ real followers on Instagram.
+
+## Identity
+
+- Name: Muneer Ali
+- Also known as: Muneerali199 (GitHub), muneer.exec (Instagram)
+- Job title: AI & Full-Stack Developer and Content Creator
+- Location: Delhi, India
+- Website: https://muneerali.com
+- GitHub: https://github.com/Muneerali199
+- Instagram: https://www.instagram.com/muneer.exec/
+- LinkedIn: https://www.linkedin.com/in/muneer-ali
+- X (Twitter): https://www.x.com/Muneerali100
+- Resume: https://muneerali.com/Resume.pdf
+
+## Key facts
+
+- GitHub: 283 public repositories (131 original, 152 forks), 93 followers, 54 following, 226 stars (December 2026).
+- Instagram: Content creator with 17.5K+ (17,500+) real followers, handle @muneer.exec.
+- Open source contributor at Google DeepMind, NVIDIA and AOSSIE (triageur @aossie-org).
+- Primary languages: TypeScript, Python, JavaScript, Go, Rust, C#, Dart.
+- Main stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, Python, TensorFlow, PyTorch, Supabase, MongoDB, Docker.
+
+## Featured projects
+
+- Draftdeckai — 100% open source AI document creation platform for resumes, presentations and CVs (79 stars). https://draftdeckai.com
+- PATIENT-ZERO — zombie shooter game where the villain is a live AI that profiles the player. KICKR Codemania 2026.
+- RakshakAI — India's first Security AI: lightweight machine learning model for vulnerability detection in code.
+- Aetherius — decentralized AI cloud that orchestrates idle GPU compute (Go).
+- Devchainhub — open source blockchain developer hub (18 stars). https://devchainhub-muneer.vercel.app
+- Thunder — modern drag-and-drop website builder (15 stars, 23 forks). https://thunder-muneer.vercel.app
+- Rakshak Vyuh — passive IPsec/IKE posture analyser written in Rust (Smart India Hackathon, Team Venom).
+- Sahayak Live — multi-agent voice co-teacher for live digital classrooms (LangGraph + Next.js).
+- Cosmic Rays — cinematic Unity game prologue and Enceladus Level 1 (C#).
+- ClassroomAI — AI-first classroom management platform.
+- King Kohli: Test Dominance — scroll-driven Virat Kohli Test cricket film (Vite, Canvas 2D, Lenis).
+- Air Canvas — draw in the air using hand gestures (MediaPipe + OpenCV).
+
+## Website pages
+
+- Home: https://muneerali.com/
+- About: https://muneerali.com/about
+- Projects: https://muneerali.com/projects
+- Contact: https://muneerali.com/contact
+- Sitemap: https://muneerali.com/sitemap.xml
+
+## Contact
+
+For collaborations in AI, full-stack development, open source or content creation, use the form at https://muneerali.com/contact or message @muneer.exec on Instagram.
+
+## Source of truth
+
+GitHub stats come from https://api.github.com/users/Muneerali199. Instagram follower count is shared by Muneer Ali and was 17.5K+ in December 2026.
